@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-07T14:57:34.883Z",
+ "updatedAt": "2026-12-14T20:38:06.674Z",
  "provider": {
   "id": "tonguc",
   "name": "tonguç AKADEMİ",
@@ -17,25 +17,25 @@
     {
      "id": "1",
      "title": "1. Sınıf",
-     "cover": "2xNkwvqO2NQ",
+     "cover": "IJyNGJ-MlF0",
      "playlists": 61
     },
     {
      "id": "2",
      "title": "2. Sınıf",
-     "cover": "gg9CgIEJ7L4",
+     "cover": "7g6THCs2LhA",
      "playlists": 59
     },
     {
      "id": "3",
      "title": "3. Sınıf",
-     "cover": "jVtsuEKH9A8",
+     "cover": "vywQCtlGoJQ",
      "playlists": 78
     },
     {
      "id": "4",
      "title": "4. Sınıf",
-     "cover": "Zj7XAyOXplw",
+     "cover": "PBwnpRD7Poo",
      "playlists": 86
     }
    ]
@@ -47,25 +47,25 @@
     {
      "id": "5",
      "title": "5. Sınıf",
-     "cover": "17n6aivRfaU",
-     "playlists": 116
+     "cover": "Wi1x4jUY-sY",
+     "playlists": 29
     },
     {
      "id": "6",
      "title": "6. Sınıf",
-     "cover": "j8__BWSovqI",
+     "cover": "JNNmV92pJt4",
      "playlists": 121
     },
     {
      "id": "7",
      "title": "7. Sınıf",
-     "cover": "zsLNHKl3WQE",
+     "cover": "3SJnU3N_vf0",
      "playlists": 135
     },
     {
      "id": "8",
      "title": "8. Sınıf (LGS)",
-     "cover": "U1LdEdum07s",
+     "cover": "3kH7rkPNeeY",
      "playlists": 208
     }
    ]
@@ -77,13 +77,13 @@
     {
      "id": "9",
      "title": "9. Sınıf",
-     "cover": "yC0O-Xzm7DU",
+     "cover": "Xdp-TJTUpe8",
      "playlists": 153
     },
     {
      "id": "10",
      "title": "10. Sınıf",
-     "cover": "cwDxP6q-3c4",
+     "cover": "G99Pl3W5hIw",
      "playlists": 145
     },
     {
@@ -102,7 +102,7 @@
      "id": "kampus",
      "title": "YKS (tonguç KAMPÜS)",
      "cover": "aBct3RxYdTg",
-     "playlists": 243
+     "playlists": 244
     },
     {
      "id": "akademi",
